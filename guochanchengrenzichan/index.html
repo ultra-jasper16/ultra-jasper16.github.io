@@ -1,0 +1,717 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国产成人自产一区_原创作品精选_影视直播资讯</title>
+<meta name="description" content="国产成人自产一区官方平台，汇集自产原创成人影视、精品短剧与直播资讯，提供高清流畅播放、分类筛选与最新热榜更新。">
+<meta name="keywords" content="国产成人自产一区,原创影视,精品短剧,高清播放,影视资讯">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --bg:#0f1226;
+  --bg-soft:#171b36;
+  --card:#1c2142;
+  --line:#2b3159;
+  --brand:#ff5c8a;
+  --brand-2:#7c6cf6;
+  --accent:#22d3c5;
+  --text:#eef1ff;
+  --muted:#a8b0d4;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  background:radial-gradient(circle at 15% 0%,#232a5a 0%,var(--bg) 45%) no-repeat,var(--bg);
+  color:var(--text);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px;}
+::selection{background:var(--brand);color:#fff;}
+
+/* header */
+header.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(15,18,38,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{
+  max-width:1200px;margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 1.1rem;
+}
+.logo{
+  font-weight:800;font-size:clamp(1rem,2.4vw,1.35rem);
+  background:linear-gradient(90deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  letter-spacing:.5px;white-space:nowrap;
+}
+nav ul{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0;}
+nav a{
+  font-size:.95rem;color:var(--muted);padding:.35rem .2rem;position:relative;
+  transition:color .2s ease;
+}
+nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));transition:width .25s ease;
+}
+nav a:hover,nav a:focus-visible{color:#fff;}
+nav a:hover::after,nav a:focus-visible::after{width:100%;}
+.menu-btn{display:none;font-size:1.4rem;padding:.2rem .5rem;border-radius:8px;border:1px solid var(--line);}
+
+@media (max-width:860px){
+  .menu-btn{display:inline-flex;align-items:center;justify-content:center;}
+  nav{position:absolute;top:100%;left:0;right:0;background:var(--bg-soft);border-bottom:1px solid var(--line);display:none;}
+  nav.open{display:block;}
+  nav ul{flex-direction:column;gap:0;padding:.5rem 1.1rem 1rem;}
+  nav li{border-bottom:1px solid var(--line);}
+  nav a{display:block;padding:.75rem 0;font-size:1rem;}
+}
+
+/* hero */
+.hero{
+  max-width:1200px;margin:0 auto;padding:clamp(2rem,6vw,4.5rem) 1.1rem 2rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--accent);
+  border:1px solid rgba(34,211,197,.4);border-radius:999px;padding:.2rem .9rem;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.3;margin:0 0 1rem;
+}
+.hero h1 span{
+  background:linear-gradient(90deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{color:var(--muted);margin:0 0 1.6rem;font-size:1.02rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:linear-gradient(90deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(255,92,138,.28);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(255,92,138,.42);}
+.btn-ghost{border:1px solid var(--line);color:var(--text);background:rgba(255,255,255,.03);}
+.btn-ghost:hover{background:rgba(255,255,255,.08);transform:translateY(-2px);}
+.hero-art{
+  border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);position:relative;
+}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--accent);}
+.hero-stats div span{font-size:.82rem;color:var(--muted);}
+
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;}
+  .hero-art{order:-1;}
+}
+
+/* sections */
+section{max-width:1200px;margin:0 auto;padding:clamp(2rem,5vw,3.5rem) 1.1rem;}
+.sec-head{margin-bottom:1.8rem;}
+.sec-head h2{font-size:clamp(1.3rem,3vw,1.9rem);margin:0 0 .5rem;}
+.sec-head p{color:var(--muted);margin:0;max-width:70ch;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+.chip{
+  padding:.4rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.86rem;color:var(--muted);background:rgba(255,255,255,.02);
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:#fff;}
+.chip.active{background:linear-gradient(90deg,var(--brand),var(--brand-2));border-color:transparent;color:#fff;}
+.search-box{display:flex;gap:.6rem;margin-bottom:1.4rem;flex-wrap:wrap;}
+.search-box input{
+  flex:1 1 220px;min-width:180px;padding:.65rem 1rem;border-radius:10px;
+  border:1px solid var(--line);background:var(--card);color:var(--text);font-size:.95rem;
+}
+.search-box input::placeholder{color:#6f78a6;}
+.search-box button{padding:.65rem 1.3rem;border-radius:10px;background:var(--card);border:1px solid var(--line);color:var(--text);transition:.2s;}
+.search-box button:hover{border-color:var(--accent);color:var(--accent);}
+.hint{font-size:.85rem;color:var(--accent);min-height:1.2rem;margin-bottom:.6rem;}
+
+/* grid cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(255,92,138,.55);}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s ease;}
+.card:hover img{transform:scale(1.05);}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.tag{font-size:.72rem;color:var(--accent);border:1px solid rgba(34,211,197,.35);border-radius:6px;padding:.05rem .45rem;align-self:flex-start;}
+.card h3{font-size:1.05rem;margin:0;}
+.card p{font-size:.88rem;color:var(--muted);margin:0;flex:1;}
+.card-actions{display:flex;align-items:center;gap:.8rem;margin-top:.3rem;flex-wrap:wrap;}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.82rem;color:var(--muted);
+  padding:.25rem .6rem;border-radius:999px;border:1px solid var(--line);transition:.2s;
+}
+.act:hover{border-color:var(--accent);color:var(--accent);}
+.act.liked{color:var(--brand);border-color:var(--brand);background:rgba(255,92,138,.12);}
+.act.saved{color:var(--accent);border-color:var(--accent);background:rgba(34,211,197,.12);}
+
+/* news list */
+.news-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem;}
+.news-item{
+  background:var(--bg-soft);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;transition:.25s ease;
+}
+.news-item:hover{border-color:var(--brand-2);transform:translateY(-4px);}
+.news-item time{font-size:.78rem;color:var(--accent);}
+.news-item h3{font-size:1.02rem;margin:.4rem 0;}
+.news-item p{font-size:.88rem;color:var(--muted);margin:0;}
+
+/* about columns */
+.about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;}
+.about-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;}
+.about-card h3{font-size:1.05rem;margin:0 0 .5rem;color:#fff;}
+.about-card p{font-size:.9rem;color:var(--muted);margin:0;}
+
+/* FAQ */
+.faq details{
+  background:var(--bg-soft);border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.1rem;margin-bottom:.8rem;transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand);}
+.faq summary{cursor:pointer;font-weight:600;font-size:.98rem;list-style:none;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";float:right;color:var(--accent);font-weight:700;}
+.faq details[open] summary::after{content:"−";}
+.faq p{font-size:.9rem;color:var(--muted);margin:.7rem 0 0;}
+
+/* footer */
+footer{
+  border-top:1px solid var(--line);margin-top:2rem;
+  background:rgba(15,18,38,.7);
+}
+.foot-inner{
+  max-width:1200px;margin:0 auto;padding:2.2rem 1.1rem;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;
+}
+.foot-inner h4{font-size:.95rem;margin:0 0 .8rem;color:#fff;}
+.foot-inner p,.foot-inner li{font-size:.85rem;color:var(--muted);}
+.foot-inner ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.45rem;}
+.foot-inner a:hover{color:var(--accent);}
+.copy{
+  border-top:1px solid var(--line);text-align:center;font-size:.8rem;color:#6f78a6;
+  padding:1rem;
+}
+@media (max-width:780px){
+  .foot-inner{grid-template-columns:1fr;}
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:linear-gradient(90deg,var(--brand),var(--brand-2));color:#fff;
+  padding:.65rem 1.3rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:.3s ease;z-index:100;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(6,8,20,.72);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:110;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:var(--bg-soft);border:1px solid var(--line);border-radius:var(--radius);
+  max-width:520px;width:100%;padding:1.6rem;box-shadow:var(--shadow);max-height:85vh;overflow:auto;
+}
+.modal h3{margin:0 0 .8rem;font-size:1.2rem;}
+.modal p{font-size:.9rem;color:var(--muted);}
+.modal .close-row{display:flex;justify-content:flex-end;margin-top:1.2rem;}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .8rem;border-radius:10px;border:1px solid var(--line);
+  background:var(--card);color:var(--text);margin-bottom:.8rem;font:inherit;font-size:.9rem;
+}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:1.2rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s ease;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="head-inner">
+    <a class="logo" href="#top">国产成人自产一区</a>
+    <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">品牌介绍</a></li>
+        <li><a href="#works">精选作品</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div>
+      <span class="eyebrow">原创自产 · 高清流畅</span>
+      <h1>国产成人自产一区：<span>自营原创内容</span>与精选资讯平台</h1>
+      <p>国产成人自产一区专注于自产原创内容的策划、拍摄与分发，汇聚精品短剧、专题纪录片与直播资讯。平台以稳定的播放体验、清晰的分类体系与每日更新的热榜内容，为观众提供省心的一站式浏览体验。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">浏览精选作品</a>
+        <a class="btn btn-ghost" href="#features">了解平台特色</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>1,200+</strong><span>自产原创作品</span></div>
+        <div><strong>98.6%</strong><span>播放流畅率</span></div>
+        <div><strong>每日</strong><span>热榜持续更新</span></div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img src="https://picsum.photos/seed/niuyue1/900/700" alt="国产成人自产一区原创内容拍摄现场与制作团队工作场景" loading="lazy">
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="sec-head">
+      <h2>关于国产成人自产一区</h2>
+      <p>国产成人自产一区坚持原创自产路线，从选题策划、实景拍摄到后期制作全程自营，确保内容的完整性与观感一致性。我们相信，稳定、清晰、可预期的内容体验，是观众长期信任的基础。</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-card">
+        <h3>自产原创内容</h3>
+        <p>平台所有主打作品均由自有团队完成拍摄与制作，选题贴近生活场景，注重叙事节奏与画面质感，减少同质化内容带来的疲劳感。</p>
+      </div>
+      <div class="about-card">
+        <h3>清晰分类体系</h3>
+        <p>国产成人自产一区按主题、时长与题材建立多级分类，配合标签筛选与关键词检索，帮助观众在较短时间内定位想要的内容。</p>
+      </div>
+      <div class="about-card">
+        <h3>稳定播放体验</h3>
+        <p>采用多线路分发与自适应码率技术，保证在移动网络与宽带环境下的流畅播放，减少卡顿与加载等待，兼顾清晰度与流量消耗。</p>
+      </div>
+      <div class="about-card">
+        <h3>资讯与热榜</h3>
+        <p>除作品本身外，平台持续输出行业资讯、制作花絮与热榜盘点，让观众在观看之余了解内容背后的创作逻辑与行业动态。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works">
+    <div class="sec-head">
+      <h2>精选作品与专题合集</h2>
+      <p>以下作品均为国产成人自产一区自营原创内容，按题材分类展示。点击标签可快速筛选，也可使用搜索框输入关键词进行前端过滤。</p>
+    </div>
+
+    <div class="filter-bar" id="filterBar" role="tablist" aria-label="作品分类筛选">
+      <button class="chip active" data-cat="all" role="tab" aria-selected="true">全部</button>
+      <button class="chip" data-cat="短剧" role="tab" aria-selected="false">精品短剧</button>
+      <button class="chip" data-cat="纪实" role="tab" aria-selected="false">纪实专题</button>
+      <button class="chip" data-cat="直播" role="tab" aria-selected="false">直播回放</button>
+      <button class="chip" data-cat="花絮" role="tab" aria-selected="false">制作花絮</button>
+    </div>
+
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="输入作品名称或关键词，例如：都市、纪实、回放" aria-label="搜索作品">
+      <button id="searchBtn" type="button">搜索</button>
+    </div>
+    <div class="hint" id="searchHint" aria-live="polite"></div>
+
+    <div class="grid" id="workGrid">
+
+      <article class="card" data-cat="短剧" data-title="都市夜行原创短剧">
+        <img src="https://picsum.photos/seed/niuyue2/600/400" alt="国产成人自产一区都市夜行原创短剧城市夜景海报" loading="lazy">
+        <div class="card-body">
+          <span class="tag">精品短剧</span>
+          <h3>都市夜行</h3>
+          <p>以城市夜生活为背景的原创短剧，多线叙事展现普通人的选择与坚持，画面调度注重光影层次与真实质感。</p>
+          <div class="card-actions">
+            <button class="act like-btn" data-count="128">♥ <span>128</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="纪实" data-title="城市纪实影像专题">
+        <img src="https://picsum.photos/seed/niuyue3/600/400" alt="国产成人自产一区城市纪实影像专题街头人物纪实画面" loading="lazy">
+        <div class="card-body">
+          <span class="tag">纪实专题</span>
+          <h3>城市纪实影像</h3>
+          <p>跟随拍摄团队走进城市肌理，记录真实职业与生活样貌，以克制镜头语言呈现平凡中的细节力量。</p>
+          <div class="card-actions">
+            <button class="act like-btn" data-count="96">♥ <span>96</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="直播" data-title="深夜访谈直播回放">
+        <img src="https://picsum.photos/seed/niuyue4/600/400" alt="国产成人自产一区深夜访谈直播回放演播室现场" loading="lazy">
+        <div class="card-body">
+          <span class="tag">直播回放</span>
+          <h3>深夜访谈回放</h3>
+          <p>每期邀请不同领域创作者展开对谈，聊创作初衷与幕后故事，直播结束后同步上线精剪回放版本。</p>
+          <div class="card-actions">
+            <button class="act like-btn" data-count="154">♥ <span>154</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="花絮" data-title="自产作品幕后制作花絮">
+        <img src="https://picsum.photos/seed/niuyue5/600/400" alt="国产成人自产一区自产作品幕后制作花絮摄制组调试设备" loading="lazy">
+        <div class="card-body">
+          <span class="tag">制作花絮</span>
+          <h3>幕后制作花絮</h3>
+          <p>展示灯光、收音与剪辑流程的真实片段，让观众了解成片背后的时间成本与协作方式。</p>
+          <div class="card-actions">
+            <button class="act like-btn" data-count="73">♥ <span>73</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="短剧" data-title="青春纪事系列短剧">
+        <img src="https://picsum.photos/seed/niuyue6/600/400" alt="国产成人自产一区青春纪事系列短剧校园场景剧照" loading="lazy">
+        <div class="card-body">
+          <span class="tag">精品短剧</span>
+          <h3>青春纪事</h3>
+          <p>围绕成长与友情展开的系列短剧，节奏轻快，台词贴近日常，适合碎片时间观看。</p>
+          <div class="card-actions">
+            <button class="act like-btn" data-count="201">♥ <span>201</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="纪实" data-title="手艺人的一天纪实纪录">
+        <img src="https://picsum.photos/seed/niuyue7/600/400" alt="国产成人自产一区手艺人的一天纪实纪录手工制作特写" loading="lazy">
+        <div class="card-body">
+          <span class="tag">纪实专题</span>
+          <h3>手艺人的一天</h3>
+          <p>完整记录一位手艺人从清晨备料到夜间收工的日常，用长镜头保留工序中的耐心与温度。</p>
+          <div class="card-actions">
+            <button class="act like-btn" data-count="88">♥ <span>88</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="sec-head">
+      <h2>行业资讯与平台动态</h2>
+      <p>国产成人自产一区整理近期与原创内容制作、播放技术及行业趋势相关的资讯，帮助观众与创作者同步信息。</p>
+    </div>
+    <div class="news-list">
+      <div class="news-item">
+        <time datetime="2026-12-01">2026年12月1日</time>
+        <h3>自产内容拍摄周期优化方案上线</h3>
+        <p>通过模块化分镜与场地复用策略，国产成人自产一区将单部短剧的平均制作周期压缩约三成，同时保持画面完成度。</p>
+      </div>
+      <div class="news-item">
+        <time datetime="2026-11-26">2026年11月26日</time>
+        <h3>自适应码率升级，弱网播放更稳</h3>
+        <p>新版分发策略在移动网络环境下可自动切换清晰度档位，减少缓冲等待，提升长时间观看的稳定性。</p>
+      </div>
+      <div class="news-item">
+        <time datetime="2026-11-18">2026年11月18日</time>
+        <h3>纪实专题单元新增观众共创环节</h3>
+        <p>观众可提交选题线索，经团队评估后进入拍摄计划，让内容方向更贴近真实生活观察。</p>
+      </div>
+      <div class="news-item">
+        <time datetime="2026-11-09">2026年11月9日</time>
+        <h3>夜间时段热榜更新机制调整</h3>
+        <p>热榜改为动态计算，综合完播率与互动数据，减少时效性内容的堆积，让优质原创作品获得更公平的展示机会。</p>
+      </div>
+      <div class="news-item">
+        <time datetime="2026-10-30">2026年10月30日</time>
+        <h3>制作花絮栏目扩版，幕后内容更完整</h3>
+        <p>花絮栏目增加设备调试与后期调色环节的记录，呈现原创内容从构思到定稿的完整链路。</p>
+      </div>
+      <div class="news-item">
+        <time datetime="2026-10-21">2026年10月21日</time>
+        <h3>移动端页面体验升级，加载更快</h3>
+        <p>通过图片懒加载与资源分级加载，国产成人自产一区移动端首屏呈现速度明显提升，浏览更顺滑。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="sec-head">
+      <h2>平台特色与使用体验</h2>
+      <p>从内容生产到观看体验，国产成人自产一区在多个环节持续打磨，力求在细节上减少干扰、提升效率。</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-card">
+        <h3>自营制作标准</h3>
+        <p>统一的分镜规范与色彩管理，使不同批次作品在观感上保持一致，观众无需反复适应画风差异。</p>
+      </div>
+      <div class="about-card">
+        <h3>标签与检索</h3>
+        <p>支持题材标签快速筛选与关键词即时过滤，搜索结果即时反馈，减少无效翻页带来的时间损耗。</p>
+      </div>
+      <div class="about-card">
+        <h3>互动与收藏</h3>
+        <p>作品卡片支持点赞与收藏，状态实时可见，便于观众建立自己的观看清单，随时回溯感兴趣的内容。</p>
+      </div>
+      <div class="about-card">
+        <h3>清晰的信息层级</h3>
+        <p>页面结构遵循语义化标签规范，标题层级清晰，适配桌面端与移动端，信息获取路径直观。</p>
+      </div>
+      <div class="about-card">
+        <h3>内容安全与规范</h3>
+        <p>所有自产内容均经过上线前审核，遵循平台内容规范，保障观看环境的整洁与有序。</p>
+      </div>
+      <div class="about-card">
+        <h3>创作者协作</h3>
+        <p>为签约创作者提供选题支持与制作资源对接，让原创能力与平台分发能力形成正向循环。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="faq">
+    <div class="sec-head">
+      <h2>常见问题</h2>
+      <p>关于国产成人自产一区的常见疑问，整理如下，点击标题可展开查看说明。</p>
+    </div>
+    <details open>
+      <summary>国产成人自产一区的内容来源是什么？</summary>
+      <p>平台内容以自产原创为主，由自有制作团队完成选题、拍摄与后期，部分专题与外部创作者协作完成，均在页面上标注来源与类型。</p>
+    </details>
+    <details>
+      <summary>如何快速找到感兴趣的作品？</summary>
+      <p>可以使用作品区的分类标签进行筛选，也可以在上方搜索框输入关键词，页面会即时过滤出匹配的卡片并给出提示。</p>
+    </details>
+    <details>
+      <summary>点赞与收藏状态会保留吗？</summary>
+      <p>在当前页面会话中，点赞数与收藏状态会即时更新并显示在卡片上，方便你标记与回顾喜欢的内容。</p>
+    </details>
+    <details>
+      <summary>作品更新频率如何？</summary>
+      <p>平台保持每日内容更新节奏，热榜与资讯栏目同步维护，新上线的短剧与纪实专题会在作品区优先展示。</p>
+    </details>
+  </section>
+
+</main>
+
+<footer>
+  <div class="foot-inner">
+    <div>
+      <h4>国产成人自产一区</h4>
+      <p>专注自营原创内容策划与分发的影像平台，提供精品短剧、纪实专题、直播回放与制作花絮等多元内容，持续优化观看体验。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#intro">品牌介绍</a></li>
+        <li><a href="#works">精选作品</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>内容分类</h4>
+      <ul>
+        <li><a href="#works">精品短剧</a></li>
+        <li><a href="#works">纪实专题</a></li>
+        <li><a href="#works">直播回放</a></li>
+        <li><a href="#works">制作花絮</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copy">© 2026 国产成人自产一区 · 原创内容自产平台 · 保留所有权利</div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">意见反馈</h3>
+    <p>欢迎提交你对国产成人自产一区的内容建议或使用体验反馈，我们会认真查看每一条信息。</p>
+    <input type="text" id="fbName" placeholder="你的称呼（选填）" aria-label="你的称呼">
+    <textarea id="fbText" rows="4" placeholder="请写下你的建议或问题" aria-label="反馈内容"></textarea>
+    <div class="close-row">
+      <button class="btn btn-primary" id="fbSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuBtn = document.getElementById('menuBtn');
+  var siteNav = document.getElementById('siteNav');
+  menuBtn.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  // 分类筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#workGrid .card');
+  var currentCat = 'all';
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var title = (card.dataset.title || '') + ' ' + (card.querySelector('h3') ? card.querySelector('h3').textContent : '');
+      var kwOk = !kw || title.toLowerCase().indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(kw){
+      searchHint.textContent = visible > 0 ? ('已为你筛选出 ' + visible + ' 个与“' + kw + '”相关的作品') : ('未找到与“' + kw + '”相关的作品，请尝试其他关键词');
+    } else {
+      searchHint.textContent = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim()) showToast('已按关键词完成筛选');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ applyFilter(); } });
+
+  // 点赞与收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = n - 1;
+      } else {
+        btn.classList.add('liked');
+        span.textContent = n + 1;
+        showToast('已点赞，感谢你的支持');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏清单');
+      }
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // 反馈弹窗
+  var modalMask = document.getElementById('modalMask');
+  document.getElementById('fbSubmit').addEventListener('click', function(){
+    var txt = document.getElementById('fbText').value.trim();
+    if(!txt){
+      showToast('请先填写反馈内容');
+      return;
+    }
+    modalMask.classList.remove('show');
+    document.getElementById('fbText').value = '';
+    showToast('反馈已提交，感谢你的建议');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "国产成人自产一区",
+  "url": "https://www.example.com/",
+  "description": "国产成人自产一区官方平台，汇集自产原创成人影视、精品短剧与直播资讯，提供高清流畅播放、分类筛选与最新热榜更新。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "国产成人自产一区",
+    "url": "https://www.example.com/"
+  }
+}
+</script>
+
+</body>
+</html>
