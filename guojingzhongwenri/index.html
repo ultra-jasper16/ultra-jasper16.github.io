@@ -1,0 +1,927 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国精中文日_国精中文日品牌文化节_国精中文日年度盛典</title>
+<meta name="description" content="国精中文日是聚焦中文表达与国货精品的年度品牌文化节，汇集品牌故事、匠心产品展、城市巡展活动，传递精益求精的中文品牌力量。">
+<meta name="keywords" content="国精中文日,中文品牌文化节,国货精品,品牌盛典">
+<meta name="theme-color" content="#1c3a5e">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --navy:#1c3a5e;
+  --navy-deep:#12283f;
+  --teal:#0f8a8a;
+  --teal-light:#e3f3f2;
+  --gold:#c49a4a;
+  --ink:#22303d;
+  --grey:#6b7b8c;
+  --line:#dfe6ec;
+  --bg:#f6f8fa;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,40,63,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:90;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-size:1.3rem;font-weight:800;letter-spacing:.06em;
+  color:var(--navy);display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:12px;height:22px;border-radius:3px;
+  background:linear-gradient(180deg,var(--teal),var(--navy));
+  display:inline-block;
+}
+.nav{display:flex;gap:.35rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--grey);
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--teal-light);color:var(--navy);outline:none}
+.nav a.active{background:var(--navy);color:#fff}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:40px;font-size:1.2rem;color:var(--navy);cursor:pointer;
+}
+.menu-toggle:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(circle at 80% 20%,rgba(15,138,138,.55),transparent 55%),
+    linear-gradient(135deg,var(--navy-deep) 0%,var(--navy) 60%,#2a5480 100%);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;
+  align-items:center;padding:4.2rem 0 3.6rem;
+}
+.hero-badge{
+  display:inline-block;border:1px solid rgba(255,255,255,.4);
+  border-radius:999px;padding:.25rem .9rem;font-size:.8rem;letter-spacing:.18em;
+  color:#d8ecf0;margin-bottom:1.2rem;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4vw,2.9rem);line-height:1.28;
+  font-weight:800;letter-spacing:.02em;margin-bottom:1rem;
+}
+.hero h1 span{color:#8fe0d6}
+.hero p.lead{color:#d3dfe9;font-size:1.02rem;max-width:34rem}
+.hero-meta{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem;
+}
+.chip{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  border-radius:999px;padding:.3rem .95rem;font-size:.85rem;color:#eaf3f7;
+}
+.hero-visual{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:20px;padding:1rem;box-shadow:0 24px 60px rgba(0,0,0,.25);
+}
+.hero-visual img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-visual figcaption{
+  font-size:.82rem;color:#c7d9e6;margin-top:.75rem;text-align:center;
+}
+
+/* ---------- Section basics ---------- */
+.section{padding:3.6rem 0}
+.section-head{max-width:720px;margin-bottom:2.2rem}
+.eyebrow{
+  font-size:.8rem;letter-spacing:.2em;color:var(--teal);
+  font-weight:700;text-transform:uppercase;margin-bottom:.45rem;
+}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--navy);
+  line-height:1.35;margin-bottom:.7rem;
+}
+.section-head p{color:var(--grey);font-size:.98rem}
+.alt-bg{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ---------- Intro / about ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.about-text p{margin-bottom:1rem;color:#3b4b5b}
+.about-text p strong{color:var(--navy)}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem}
+.stat{
+  background:var(--teal-light);border-radius:var(--radius);padding:1rem;
+  text-align:center;
+}
+.stat b{display:block;font-size:1.5rem;color:var(--navy)}
+.stat span{font-size:.82rem;color:var(--grey)}
+.about-figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.about-figure img{aspect-ratio:3/2;object-fit:cover}
+
+/* ---------- Feature cards ---------- */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfe0dd;
+}
+.card h3{font-size:1.08rem;color:var(--navy);margin-bottom:.55rem}
+.card p{font-size:.92rem;color:var(--grey)}
+.card .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--teal-light);color:var(--teal);font-size:1.2rem;margin-bottom:.9rem;
+}
+
+/* ---------- Filter / search ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  margin-bottom:1.8rem;
+}
+.search-wrap{position:relative;flex:1 1 260px;max-width:340px}
+.search-wrap input{
+  width:100%;padding:.6rem 2.4rem .6rem 1rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.92rem;background:#fff;color:var(--ink);
+  transition:border-color .25s,box-shadow .25s;
+}
+.search-wrap input:focus{
+  outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(15,138,138,.15);
+}
+.search-wrap .clear-btn{
+  position:absolute;right:.5rem;top:50%;transform:translateY(-50%);
+  border:none;background:transparent;color:var(--grey);cursor:pointer;
+  font-size:1rem;padding:.2rem .4rem;border-radius:50%;
+}
+.search-wrap .clear-btn:hover{color:var(--navy)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--grey);
+  border-radius:999px;padding:.35rem .9rem;font-size:.85rem;cursor:pointer;
+  transition:all .25s;
+}
+.tag-btn:hover{border-color:var(--teal);color:var(--teal)}
+.tag-btn.active{background:var(--navy);border-color:var(--navy);color:#fff}
+.result-hint{font-size:.85rem;color:var(--grey);margin-bottom:1rem;min-height:1.2em}
+
+/* ---------- Program list ---------- */
+.program-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.program{
+  display:grid;grid-template-columns:130px 1fr;gap:1.1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:box-shadow .3s,transform .3s;
+}
+.program:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.program img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1}
+.program-body{padding:1rem 1rem 1rem 0;display:flex;flex-direction:column}
+.program-body h3{font-size:1.02rem;color:var(--navy);margin-bottom:.35rem}
+.program-body p{font-size:.88rem;color:var(--grey);flex:1}
+.program-tags{margin-top:.7rem;display:flex;gap:.4rem;flex-wrap:wrap}
+.mini-tag{font-size:.74rem;background:var(--teal-light);color:var(--teal);border-radius:6px;padding:.15rem .5rem}
+.program-actions{
+  display:flex;gap:.8rem;align-items:center;margin-top:.8rem;font-size:.85rem;
+}
+.action-btn{
+  border:none;background:transparent;cursor:pointer;color:var(--grey);
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.85rem;
+  padding:.25rem .45rem;border-radius:8px;transition:color .2s,background .2s;
+}
+.action-btn:hover{background:var(--teal-light);color:var(--navy)}
+.action-btn.liked{color:#c0392b}
+.action-btn.saved{color:var(--gold)}
+.action-btn:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--grey);padding:2.5rem 0;
+  font-size:.95rem;
+}
+
+/* ---------- Timeline ---------- */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line)}
+.timeline-item{position:relative;padding-bottom:1.8rem}
+.timeline-item:last-child{padding-bottom:0}
+.timeline-item::before{
+  content:"";position:absolute;left:-2.05rem;top:.45rem;width:14px;height:14px;
+  border-radius:50%;background:var(--teal);border:3px solid #fff;box-shadow:0 0 0 2px var(--teal-light);
+}
+.timeline-item time{font-size:.8rem;color:var(--teal);font-weight:700;letter-spacing:.08em}
+.timeline-item h3{font-size:1.02rem;color:var(--navy);margin:.15rem 0 .3rem}
+.timeline-item p{font-size:.9rem;color:var(--grey)}
+
+/* ---------- FAQ ---------- */
+.faq-list{max-width:820px;margin:0 auto}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--navy);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;transition:background .2s;
+}
+.faq-q:hover{background:#f2f7f7}
+.faq-q:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}
+.faq-q .arrow{transition:transform .3s;color:var(--teal);font-size:.85rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+  padding:0 1.2rem;color:var(--grey);font-size:.92rem;
+}
+.faq-item.open .faq-a{padding-bottom:1rem}
+
+/* ---------- Comments ---------- */
+.comment-box{max-width:820px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.comment-box h3{color:var(--navy);font-size:1.05rem;margin-bottom:1rem}
+.comment-list{margin-top:1rem;display:grid;gap:.9rem}
+.comment{background:var(--bg);border-radius:10px;padding:.85rem 1rem;font-size:.9rem}
+.comment b{color:var(--navy)}
+.comment time{font-size:.75rem;color:var(--grey);margin-left:.5rem}
+.comment p{color:#3b4b5b;margin-top:.25rem}
+.comment-toggle{
+  margin-top:1rem;border:1px solid var(--teal);color:var(--teal);background:#fff;
+  border-radius:999px;padding:.45rem 1.2rem;cursor:pointer;font-size:.88rem;
+  transition:background .25s,color .25s;font-family:inherit;
+}
+.comment-toggle:hover{background:var(--teal);color:#fff}
+
+/* ---------- CTA / subscribe ---------- */
+.cta{
+  background:linear-gradient(120deg,var(--navy-deep),var(--navy) 70%,#23607a);
+  color:#fff;border-radius:22px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 20px 50px rgba(18,40,63,.25);
+}
+.cta h2{font-size:clamp(1.3rem,2.6vw,1.8rem);margin-bottom:.6rem}
+.cta p{color:#c9dae6;font-size:.95rem;margin-bottom:1.4rem}
+.cta-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 240px;max-width:320px;padding:.7rem 1.1rem;border-radius:999px;
+  border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);
+  color:#fff;font-size:.92rem;font-family:inherit;
+}
+.cta-form input::placeholder{color:#aec6d6}
+.cta-form input:focus{outline:2px solid #8fe0d6;outline-offset:1px}
+.cta-form button{
+  padding:.7rem 1.6rem;border-radius:999px;border:none;cursor:pointer;
+  background:#8fe0d6;color:var(--navy-deep);font-weight:700;font-size:.92rem;
+  transition:transform .2s,background .2s;font-family:inherit;
+}
+.cta-form button:hover{background:#a9ebe2;transform:translateY(-2px)}
+.form-msg{font-size:.85rem;color:#8fe0d6;margin-top:.8rem;min-height:1.2em}
+
+/* ---------- Footer ---------- */
+.site-footer{background:var(--navy-deep);color:#b9cad8;padding:3rem 0 1.6rem;font-size:.9rem;margin-top:3.5rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#b9cad8;transition:color .2s}
+.site-footer a:hover{color:#8fe0d6}
+.footer-brand p{color:#93a9bb;font-size:.86rem;line-height:1.8}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;text-align:center;color:#8ba0b2;font-size:.8rem}
+
+/* ---------- Back to top ---------- */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--navy);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(18,40,63,.35);opacity:0;visibility:hidden;
+  transition:opacity .3s,visibility .3s,transform .2s;z-index:80;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{transform:translateY(-3px);background:var(--teal)}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--navy-deep);color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;visibility:hidden;transition:all .3s;z-index:200;
+  box-shadow:0 10px 24px rgba(0,0,0,.25);white-space:nowrap;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 2.6rem}
+  .hero-visual{max-width:560px}
+  .about-grid{grid-template-columns:1fr;gap:1.8rem}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .program-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .menu-toggle{display:block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem .8rem 1rem;gap:.2rem;
+    box-shadow:0 14px 26px rgba(18,40,63,.08);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem 1rem;border-radius:10px}
+  .header-inner{position:relative}
+  .section{padding:2.6rem 0}
+  .card-grid{grid-template-columns:1fr}
+  .program{grid-template-columns:1fr}
+  .program img{aspect-ratio:16/9}
+  .program-body{padding:0 1.1rem 1.1rem}
+  .stat-row{grid-template-columns:repeat(3,1fr);gap:.6rem}
+  .stat b{font-size:1.2rem}
+  .stat span{font-size:.74rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.5rem}
+  .cta{padding:2rem 1.2rem;border-radius:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="国精中文日首页">国精中文日</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">关于我们</a>
+      <a href="#value">品牌内核</a>
+      <a href="#program">活动日程</a>
+      <a href="#story">品牌故事</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">参与方式</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-badge">2026 · 年度中文品牌文化节</span>
+        <h1 id="heroTitle">国精中文日：让<span>中文品牌</span>的精气神被看见</h1>
+        <p class="lead">国精中文日是一个以中文表达为核心、以国货精品为载体的年度品牌文化节。我们相信，一个好品牌的名字、一段广告语、一件产品的说明文字，都是中文力量的具体落点。每年这一天，品牌主理人、设计师、文案与消费者坐在一起，谈语言，也谈产品。</p>
+        <div class="hero-meta">
+          <span class="chip">中文品牌叙事</span>
+          <span class="chip">国货精品展</span>
+          <span class="chip">城市巡展</span>
+          <span class="chip">匠人对话</span>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="国精中文日品牌文化交流活动现场，参与者围绕中文品牌叙事展开讨论" loading="eager" width="900" height="675">
+        <figcaption>国精中文日现场：品牌主理人与文案创作者围坐交流</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">About the Day</p>
+        <h2 id="aboutTitle">什么是国精中文日</h2>
+        <p>它不只是一个日期，而是一套关于中文品牌表达的年度行动：用展览、对谈、评选与城市快闪，把「好中文」与「好产品」放在同一张桌子上讨论。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p><strong>国精中文日</strong>由一批长期从事品牌策划、字体设计与内容创作的从业者共同发起，定位为面向公众开放的中文品牌文化节。我们希望回答一个具体问题：当一个国货品牌开口说话时，它的中文应该是什么样子？</p>
+          <p>在这一天，我们并不讨论抽象的「文化自信」，而是拆开一件件真实的产品：包装上的一行说明、瓶身上的一句诗、门店里的一块指示牌。中文在这里是工具，也是审美，更是品牌与用户之间的第一层信任。</p>
+          <p>每年国精中文日会围绕一个年度主题展开，2026 年的主题定为「精确的温柔」——倡导品牌在表达上既有分寸，也有温度。围绕这一主题，我们组织城市巡展、品牌工作坊、年度中文品牌评选与开放日直播。</p>
+          <div class="stat-row">
+            <div class="stat"><b>7</b><span>城市巡展站点</span></div>
+            <div class="stat"><b>120+</b><span>参与品牌</span></div>
+            <div class="stat"><b>36</b><span>场主题对谈</span></div>
+          </div>
+        </div>
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=70" alt="国精中文日工作坊现场，设计师正在讨论中文品牌字体与包装文案" loading="lazy" width="800" height="533">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUE -->
+  <section class="section alt-bg" id="value" aria-labelledby="valueTitle">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Core Values</p>
+        <h2 id="valueTitle">国精中文日坚持的四件事</h2>
+        <p>品牌表达不是修辞比赛。我们把注意力放回可被检验的细节，让中文在商业场景里真正站得住。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">文</div>
+          <h3>中文先于口号</h3>
+          <p>国精中文日要求参与品牌提交真实的中文物料：产品说明、售后话术、公告文案。我们更关心一句话能否被理解，而不是它是否押韵。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">精</div>
+          <h3>精品需要精读</h3>
+          <p>一件国货精品的价值，往往藏在配方表、工艺参数与使用场景的准确描述里。国精中文日推动品牌把「精」写成可以被读懂的细节。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">日</div>
+          <h3>日常而非节日</h3>
+          <p>一天的节日只是入口。国精中文日更看重品牌在三百六十五天里的稳定表达，因此设有长期的文案互审与公开案例库。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">诚</div>
+          <h3>诚实是最好的文风</h3>
+          <p>不夸大功效，不使用模糊承诺，不堆砌生僻字。国精中文日把「读得懂、信得过」作为评选中文品牌案例的第一条标准。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">共</div>
+          <h3>开放共创</h3>
+          <p>文案、设计、产品经理与消费者同桌讨论。国精中文日的每一场对谈都保留提问环节，让批评与建议可以被直接说出。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">远</div>
+          <h3>为长期写作</h3>
+          <p>我们鼓励品牌建立自己的语言档案：把历年文案、命名逻辑沉淀下来。国精中文日相信，中文品牌的资产之一是它说话的方式。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAM -->
+  <section class="section" id="program" aria-labelledby="programTitle">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Programs</p>
+        <h2 id="programTitle">国精中文日年度活动日程</h2>
+        <p>从春季的城市快闪到年末的年度盛典，国精中文日全年设有多个可参与的节点。以下日程支持按关键词筛选与即时搜索。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-wrap">
+          <label for="programSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索活动</label>
+          <input type="search" id="programSearch" placeholder="搜索活动名称或关键词…" autocomplete="off">
+          <button class="clear-btn" id="clearSearch" aria-label="清空搜索" hidden>✕</button>
+        </div>
+        <div class="tags" id="tagFilter" role="group" aria-label="按类别筛选活动">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="展览">展览</button>
+          <button class="tag-btn" data-tag="对谈">对谈</button>
+          <button class="tag-btn" data-tag="工作坊">工作坊</button>
+          <button class="tag-btn" data-tag="评选">评选</button>
+        </div>
+      </div>
+
+      <p class="result-hint" id="resultHint" aria-live="polite"></p>
+
+      <div class="program-grid" id="programGrid">
+        <article class="program" data-tag="展览" data-keywords="国货精品展 中文包装 城市巡展 上海">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=400&q=70" alt="国精中文日国货精品展现场陈列的中文包装产品" loading="lazy" width="400" height="400">
+          <div class="program-body">
+            <h3>国货精品中文包装展</h3>
+            <p>精选一百二十件国货产品的包装与说明书原件，逐字标注中文表达中的修改痕迹，展示一句话是如何被反复打磨出来的。</p>
+            <div class="program-tags"><span class="mini-tag">展览</span><span class="mini-tag">上海首站</span></div>
+            <div class="program-actions">
+              <button class="action-btn like-btn" data-count="128" aria-pressed="false">♡ 喜欢 <span>128</span></button>
+              <button class="action-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tag="对谈" data-keywords="品牌主理人 中文叙事 圆桌 广州">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=400&q=70" alt="国精中文日品牌主理人圆桌对谈现场，嘉宾正在发言" loading="lazy" width="400" height="400">
+          <div class="program-body">
+            <h3>主理人圆桌：把产品说明写成散文吗</h3>
+            <p>八位国货品牌主理人围绕「说明文与文学性」展开辩论，探讨在准确与动人之间，中文品牌该如何取舍。</p>
+            <div class="program-tags"><span class="mini-tag">对谈</span><span class="mini-tag">广州</span></div>
+            <div class="program-actions">
+              <button class="action-btn like-btn" data-count="96" aria-pressed="false">♡ 喜欢 <span>96</span></button>
+              <button class="action-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tag="工作坊" data-keywords="文案 改写 工作坊 成都 实操">
+          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=400&q=70" alt="国精中文日文案改写工作坊，参与者分组修改品牌中文文案" loading="lazy" width="400" height="400">
+          <div class="program-body">
+            <h3>三小时文案改写工作坊</h3>
+            <p>带上你品牌最难写的一段中文，现场与同行互换修改。国精中文日提供改写清单与互评表，所有产出公开归档。</p>
+            <div class="program-tags"><span class="mini-tag">工作坊</span><span class="mini-tag">成都</span></div>
+            <div class="program-actions">
+              <button class="action-btn like-btn" data-count="74" aria-pressed="false">♡ 喜欢 <span>74</span></button>
+              <button class="action-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tag="评选" data-keywords="年度评选 中文品牌 案例 杭州">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=400&q=70" alt="国精中文日年度中文品牌案例评选评审现场" loading="lazy" width="400" height="400">
+          <div class="program-body">
+            <h3>年度中文品牌案例评选</h3>
+            <p>由文案、设计、传播与消费者代表组成的评审团，从可读性、准确度与长期一致性三个维度选出年度案例。</p>
+            <div class="program-tags"><span class="mini-tag">评选</span><span class="mini-tag">杭州</span></div>
+            <div class="program-actions">
+              <button class="action-btn like-btn" data-count="158" aria-pressed="false">♡ 喜欢 <span>158</span></button>
+              <button class="action-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tag="展览" data-keywords="字体 标识 中文 巡展 深圳">
+          <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=400&q=70" alt="国精中文日中文标识与字体巡展，展示品牌招牌字形演变" loading="lazy" width="400" height="400">
+          <div class="program-body">
+            <h3>招牌上的中文：标识巡展</h3>
+            <p>记录七座城市老字号与新兴国货门店的招牌字形，呈现中文品牌在街头层面的真实样貌与代际变化。</p>
+            <div class="program-tags"><span class="mini-tag">展览</span><span class="mini-tag">深圳</span></div>
+            <div class="program-actions">
+              <button class="action-btn like-btn" data-count="112" aria-pressed="false">♡ 喜欢 <span>112</span></button>
+              <button class="action-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tag="对谈" data-keywords="客服 语言 售后 对谈 北京 中文">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=400&q=70" alt="国精中文日售后语言对谈，讨论品牌客服中文表达规范" loading="lazy" width="400" height="400">
+          <div class="program-body">
+            <h3>客服语言里的中文修养</h3>
+            <p>一场关于售后话术的对谈：当用户着急时，品牌的第一句中文应该怎么写，才能既解决问题又保留尊重。</p>
+            <div class="program-tags"><span class="mini-tag">对谈</span><span class="mini-tag">北京</span></div>
+            <div class="program-actions">
+              <button class="action-btn like-btn" data-count="88" aria-pressed="false">♡ 喜欢 <span>88</span></button>
+              <button class="action-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty-tip" id="emptyTip" hidden>没有匹配的活动，试试其他关键词或切换分类。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="section alt-bg" id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Brand Story</p>
+        <h2 id="storyTitle">国精中文日的来路与去路</h2>
+        <p>从一次小型闭门讨论，到覆盖七座城市的年度文化节。下面是几个值得被记住的节点。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time datetime="2022-04">2022 年 4 月</time>
+          <h3>第一次闭门讨论</h3>
+          <p>十二位品牌文案与设计师在一间会议室里讨论同一个问题：为什么国货产品的说明书总是比广告难读。这次讨论形成了国精中文日最早的改写清单。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2023-10">2023 年 10 月</time>
+          <h3>首届国精中文日举办</h3>
+          <p>首场展览在上海一间旧厂房改造的空间举行，共展出六十余件中文包装与文案原件，吸引了超过两千名观众到场。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2025-06">2025 年 6 月</time>
+          <h3>开放案例库上线</h3>
+          <p>国精中文日将历年改写案例整理为公开档案，供品牌从业者免费查阅，并接受持续补充与纠错。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-12">2026 年 12 月</time>
+          <h3>年度主题「精确的温柔」</h3>
+          <p>2026 年的国精中文日以「精确的温柔」为题，提出品牌中文表达的十二条自检原则，并启动七城巡展。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + COMMENTS -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faqTitle">关于国精中文日的常见问题</h2>
+        <p>如果你正准备第一次参与，这几个问题或许能帮你少走弯路。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">国精中文日需要购票吗？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>展览与圆桌对谈对公众免费开放，需提前登记；工作坊与年度评选观礼为限额活动，会在开放报名时公布具体规则。所有日程均可在本页活动板块筛选查看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">什么样的品牌可以参与国精中文日？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>只要品牌有真实的中文物料可以展示，均可提交申请，行业不限。我们更看重材料的具体程度：一段完整的说明书、一次沟通记录、一张门店指示牌，都比一份品牌宣言更有说服力。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">国精中文日会评价品牌好坏吗？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>我们只做案例呈现与公开讨论，不做品牌排名。年度评选聚焦中文表达的具体手法的优劣，评选结果会附上评审意见，供其他品牌参考与反驳。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">个人创作者可以参与吗？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>可以。国精中文日设有面向个人写作者与设计师的开放麦环节，欢迎带上自己的作品与修改过程。我们尤其欢迎那些被否决过的方案，它们往往比成品更有信息量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何获取国精中文日的最新日程？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>可在本页底部订阅日程通知，或在活动板块使用搜索与筛选功能随时查看。每场活动开始前两周，我们会通过订阅渠道发送提醒。</p></div>
+        </div>
+      </div>
+
+      <div class="comment-box" style="margin-top:2.4rem">
+        <h3>现场回声</h3>
+        <div class="comment-list" id="commentList">
+          <div class="comment">
+            <b>林泊舟</b><time datetime="2026-11-28">2026-11-28</time>
+            <p>去年在工作坊里改了三遍产品说明，回来后把整本手册重写了。国精中文日最难得的是让人愿意承认自己写得不清楚。</p>
+          </div>
+          <div class="comment">
+            <b>许一禾</b><time datetime="2026-11-30">2026-11-30</time>
+            <p>喜欢你们对「准确」的坚持。很多品牌活动只谈美学，国精中文日谈的是用户能不能读懂。</p>
+          </div>
+        </div>
+        <div class="comment-list" id="moreComments" hidden>
+          <div class="comment">
+            <b>周竹</b><time datetime="2026-12-01">2026-12-01</time>
+            <p>建议以后增加方言版本的包装说明展示，中文的丰富性其实在地方性里。</p>
+          </div>
+          <div class="comment">
+            <b>陈默</b><time datetime="2026-12-02">2026-12-02</time>
+            <p>作为产品经理，第一次意识到说明书的每一行都算品牌表达。回去就把参数表重新排了。</p>
+          </div>
+        </div>
+        <button class="comment-toggle" id="commentToggle" aria-expanded="false" aria-controls="moreComments">展开更多回声</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN / CTA -->
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta">
+        <h2 id="joinTitle">参与 2026 国精中文日</h2>
+        <p>订阅日程通知，第一时间获知城市巡展、工作坊与年度评选的开放报名时间。</p>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label for="emailInput" style="position:absolute;left:-9999px">邮箱</label>
+          <input type="email" id="emailInput" placeholder="你的邮箱地址" required>
+          <button type="submit">订阅日程</button>
+        </form>
+        <div class="form-msg" id="formMsg" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>国精中文日</h4>
+        <p>以中文为线索，重新阅读国货精品。国精中文日持续记录品牌表达的每一个细节，让好中文与好产品相互成就。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于国精中文日</a></li>
+          <li><a href="#value">品牌内核</a></li>
+          <li><a href="#program">活动日程</a></li>
+          <li><a href="#story">品牌故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#program">品牌案例提交</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">订阅日程</a></li>
+          <li><a href="#faq">个人创作者报名</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>合作咨询：hello@guojingzhongwen.example</li>
+          <li>媒体联络：press@guojingzhongwen.example</li>
+          <li>工作日 10:00 – 18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 国精中文日 · 本页内容用于展示年度中文品牌文化节信息
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"国精中文日",
+  "alternateName":"国精中文日品牌文化节",
+  "description":"国精中文日是聚焦中文表达与国货精品的年度品牌文化节，通过展览、对谈、工作坊与年度评选，推动品牌中文表达的准确与温度。",
+  "foundingDate":"2022",
+  "url":"https://example.com/guojing-zhongwen-day",
+  "event":{
+    "@type":"Event",
+    "name":"2026 国精中文日年度盛典",
+    "startDate":"2026-12-03",
+    "eventAttendanceMode":"https://schema.org/MixedEventAttendanceMode",
+    "location":{
+      "@type":"Place",
+      "name":"上海 · 国精中文日主展场",
+      "address":"上海市"
+    }
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Mobile nav ---------- */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  /* ---------- Search + tag filter ---------- */
+  var searchInput = document.getElementById('programSearch');
+  var clearBtn = document.getElementById('clearSearch');
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.program'));
+  var emptyTip = document.getElementById('emptyTip');
+  var resultHint = document.getElementById('resultHint');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var tagMatch = (activeTag === 'all') || card.getAttribute('data-tag') === activeTag;
+      var content = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var textMatch = !q || content.indexOf(q) !== -1;
+      var show = tagMatch && textMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    emptyTip.hidden = count !== 0;
+    clearBtn.hidden = searchInput.value.length === 0;
+    if(q || activeTag !== 'all'){
+      resultHint.textContent = '当前筛选结果：' + count + ' 项活动';
+    } else {
+      resultHint.textContent = '共 ' + cards.length + ' 项活动可浏览';
+    }
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    searchInput.focus();
+    applyFilter();
+  });
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* ---------- Like / Save ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? base + 1 : base;
+      btn.innerHTML = (liked ? '♥ 已喜欢 ' : '♡ 喜欢 ') + '<span>' + span.textContent + '</span>';
+      showToast(liked ? '已为活动点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该活动' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var panel = q.nextElementSibling;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        it.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- Comments toggle ---------- */
+  var commentToggle = document.getElementById('commentToggle');
+  var moreComments = document.getElementById('moreComments');
+  commentToggle.addEventListener('click', function(){
+    var hidden = moreComments.hidden;
+    moreComments.hidden = !hidden;
+    commentToggle.setAttribute('aria-expanded', hidden ? 'true' : 'false');
+    commentToggle.textContent = hidden ? '收起回声' : '展开更多回声';
+    if(hidden){
+      showToast('已展开两条现场回声');
+    }
+  });
+
+  /* ---------- Subscribe form ---------- */
+  var joinForm = document.getElementById('joinForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      formMsg.style.color = '#ffd2c9';
+      emailInput.focus();
+      return;
+    }
+    formMsg.style.color = '#8fe0d6';
+    formMsg.textContent = '订阅成功，国精中文日的最新日程将发送至 ' + v;
+    showToast('日程订阅成功');
+    joinForm.reset();
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Nav active state on scroll ---------- */
+  var sections = ['about','value','program','story','faq','join'].map(function(id){
+    return document.getElementById(id);
+  }).filter(Boolean);
+  var navLinks = document.querySelectorAll('.nav a');
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        navLinks.forEach(function(a){
+          a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+        });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>
